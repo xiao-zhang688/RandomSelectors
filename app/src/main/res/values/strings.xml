@@ -1,0 +1,11 @@
+<resources>
+        <string name="app_name">让上天决定</string>
+        <string name="app_title">今天吃什么？</string>
+        <string name="input_hint">输入你想吃的食物，然后点击添加</string>
+        <string name="food_hint">例如：火锅、烧烤、面条...</string>
+        <string name="add_food">添加食物</string>
+        <string name="food_list">已添加的食物：</string>
+        <string name="no_food">还没有添加食物</string>
+        <string name="random_select">随机选择</string>
+        <string name="result_hint">等待选择...</string>
+</resources>
