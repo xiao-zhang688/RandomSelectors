@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <!-- 页面标题：衣服选择器 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/clothes_app_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 输入区提示文字 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/clothes_input_hint"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- 衣物名称输入框 -->
+    <EditText
+        android:id="@+id/clothesInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/clothes_hint"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- 添加衣物按钮 -->
+    <Button
+        android:id="@+id/addButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/clothes_add"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 衣物列表标题 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/clothes_list_title"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <!-- 已添加衣物列表展示区 -->
+    <TextView
+        android:id="@+id/clothesListDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:text="@string/clothes_no_item"
+        android:padding="12dp"
+        android:background="@android:color/darker_gray"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 随机选择按钮 -->
+    <Button
+        android:id="@+id/randomButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/clothes_random_select"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 随机结果展示区 -->
+    <TextView
+        android:id="@+id/resultDisplay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/clothes_result_hint"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/holo_blue_dark" />
+
+</LinearLayout>

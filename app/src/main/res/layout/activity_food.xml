@@ -6,25 +6,25 @@
     android:padding="16dp"
     android:gravity="center_horizontal">
 
-    <!-- 标题 -->
+    <!-- 页面标题：食物选择器 -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/app_title"
+        android:text="@string/food_app_title"
         android:textSize="24sp"
         android:textStyle="bold"
         android:layout_marginTop="32dp"
         android:layout_marginBottom="16dp" />
 
-    <!-- 输入提示 -->
+    <!-- 输入区提示文字 -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/input_hint"
+        android:text="@string/food_input_hint"
         android:textSize="16sp"
         android:layout_marginBottom="8dp" />
 
-    <!-- 输入框 -->
+    <!-- 食物名称输入框 -->
     <EditText
         android:id="@+id/foodInput"
         android:layout_width="match_parent"
@@ -33,28 +33,29 @@
         android:padding="12dp"
         android:layout_marginBottom="8dp" />
 
-    <!-- 添加按钮 -->
+    <!-- 添加食物按钮 -->
     <Button
         android:id="@+id/addButton"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/add_food"
+        android:text="@string/food_add"
         android:layout_marginBottom="16dp" />
 
-    <!-- 已添加的食物列表 -->
+    <!-- 食物列表标题 -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/food_list"
+        android:text="@string/food_list_title"
         android:textSize="16sp"
         android:textStyle="bold"
         android:layout_marginBottom="8dp" />
 
+    <!-- 已添加食物列表展示区 -->
     <TextView
         android:id="@+id/foodListDisplay"
         android:layout_width="match_parent"
         android:layout_height="100dp"
-        android:text="@string/no_food"
+        android:text="@string/food_no_item"
         android:padding="12dp"
         android:background="@android:color/darker_gray"
         android:layout_marginBottom="16dp" />
@@ -64,16 +65,16 @@
         android:id="@+id/randomButton"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/random_select"
+        android:text="@string/food_random_select"
         android:textSize="18sp"
         android:layout_marginBottom="16dp" />
 
-    <!-- 结果显示 -->
+    <!-- 随机结果展示区 -->
     <TextView
         android:id="@+id/resultDisplay"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/result_hint"
+        android:text="@string/food_result_hint"
         android:textSize="20sp"
         android:textStyle="bold"
         android:textColor="@android:color/holo_blue_dark" />

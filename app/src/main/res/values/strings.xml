@@ -1,11 +1,24 @@
 <resources>
-        <string name="app_name">让上天决定</string>
-        <string name="app_title">今天吃什么？</string>
-        <string name="input_hint">输入你想吃的食物，然后点击添加</string>
-        <string name="food_hint">例如：火锅、烧烤、面条...</string>
-        <string name="add_food">添加食物</string>
-        <string name="food_list">已添加的食物：</string>
-        <string name="no_food">还没有添加食物</string>
-        <string name="random_select">随机选择</string>
-        <string name="result_hint">等待选择...</string>
+
+    <string name="app_name">让上天决定</string>
+
+    <!-- 食物页面 -->
+    <string name="food_app_title">今天吃什么？</string>
+    <string name="food_input_hint">输入你想吃的食物，然后点击添加</string>
+    <string name="food_hint">例如：火锅、烧烤、面条...</string>
+    <string name="food_add">添加食物</string>
+    <string name="food_list_title">已添加的食物：</string>
+    <string name="food_no_item">还没有添加食物</string>
+    <string name="food_random_select">随机选择</string>
+    <string name="food_result_hint">等待选择...</string>
+
+    <!-- 衣服页面 -->5
+    <string name="clothes_app_title">今天穿什么</string>
+    <string name="clothes_input_hint">请输入你想添加的衣服</string>
+    <string name="clothes_hint">例如：T恤、牛仔裤、连衣裙</string>
+    <string name="clothes_add">添加衣服</string>
+    <string name="clothes_list_title">已添加的衣服</string>
+    <string name="clothes_no_item">暂无衣服</string>
+    <string name="clothes_random_select">随机选一件</string>
+    <string name="clothes_result_hint">随机结果：</string>
 </resources>

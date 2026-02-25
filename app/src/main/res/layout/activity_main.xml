@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- 校徽装饰 -->
+    <ImageView
+        android:id="@+id/iv_image"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/schoolemble"
+        android:scaleType="centerCrop"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:layout_editor_absoluteX="105dp"
+        tools:layout_editor_absoluteY="-12dp" />
+
+    <!-- 用户名输入框 -->
+    <EditText
+        android:id="@+id/et_main_username"
+        android:layout_width="200dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="200dp"
+        android:hint="用户名(不能过于简单)"
+        app:layout_constraintBottom_toTopOf="@id/et_main_password"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.502"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 密码输入框 -->
+    <EditText
+        android:id="@+id/et_main_password"
+        android:layout_width="200dp"
+        android:layout_height="40dp"
+        android:hint="密码"
+        app:layout_constraintTop_toBottomOf="@id/et_main_username"
+        app:layout_constraintBottom_toTopOf="@id/btn_main_login"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"/>
+
+    <!-- 登录按钮 -->
+    <Button
+        android:id="@+id/btn_main_login"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:text="登录"
+        app:layout_constraintTop_toBottomOf="@id/et_main_password"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="100dp"/>
+
+    <!-- 注册按钮-->
+    <Button
+        android:id="@+id/btn_main_register"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:text="注册"
+        app:layout_constraintTop_toBottomOf="@id/btn_main_login"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

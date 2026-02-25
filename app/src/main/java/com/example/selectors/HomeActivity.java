@@ -26,18 +26,20 @@ public class HomeActivity extends AppCompatActivity {
     }
 
     private void initEvent() {
-        cardFood.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                Intent intent = new Intent(HomeActivity.this, FoodActivity.class);
-                startActivity(intent);
-            }
+        // 跳食物
+        cardFood.setOnClickListener(v -> {
+            Intent intent = new Intent(HomeActivity.this, FoodActivity.class);
+            intent.putExtra("username", getIntent().getStringExtra("username"));
+            startActivity(intent);
         });
 
-
+        // 跳衣服
+        cardClothes.setOnClickListener(v -> {
+            Intent intent = new Intent(HomeActivity.this, ClothesActivity.class);
+            startActivity(intent);
+        });
     }
 
-    // 修正后的静态跳转方法
     public static void startActivity(Context context, String username, String password) {
         Intent intent = new Intent(context, HomeActivity.class);
         intent.putExtra("username", username);

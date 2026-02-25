@@ -60,12 +60,6 @@ public class FoodActivity extends AppCompatActivity {
     private void addFood() {
         String food = foodInput.getText().toString().trim();
 
-        // 检查输入是否为空
-        if (food.isEmpty()) {
-            Toast.makeText(this, "请输入食物名称！", Toast.LENGTH_SHORT).show();
-            return;
-        }
-
         // 添加到列表
         foodList.add(food);
 
@@ -75,22 +69,18 @@ public class FoodActivity extends AppCompatActivity {
         // 更新显示
         updateFoodListDisplay();
 
-        // 提示成功
-        Toast.makeText(this, "已添加: " + food, Toast.LENGTH_SHORT).show();
+
     }
 
     // 随机选择食物方法
     private void selectRandomFood() {
         // 检查列表是否为空
-        if (foodList.isEmpty()) {
-            Toast.makeText(this, "请先添加食物！", Toast.LENGTH_SHORT).show();
-            return;
-        }
+
 
         // 创建随机数生成器
         Random random = new Random();
 
-        // 生成随机索引 (0 到 列表大小-1)
+        // 生成随机索引
         int randomIndex = random.nextInt(foodList.size());
 
         // 获取随机食物
